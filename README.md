@@ -1,2 +1,7 @@
-# manager-clone-risk
-Manager Clone Risk — Eleanor Ridge financial tool by Shimran Alam
+# Manager Clone Risk
+
+Risk of copying a 13F blindly.
+
+Free 13f tool from Eleanor Ridge. Education only, not financial advice.
+
+Built by Shimran Alam.
